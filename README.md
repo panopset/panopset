@@ -44,7 +44,7 @@ Once everything is set up, then you can update and build:
 | ./update.sh | update.cmd  | Git update.                                       |
 | ./build.sh  | build.cmd   | Build desktop and beam.                           |
 | ./jpk.sh    | jpk.cmd     | Create an installer for this platform.            |
-| ./generateVersion.sh| Linux only. | Prepare next version, based on deploy.properties. | 
+| ./generateVersion.sh| Debian Linux only. | Prepare next version, based on deploy.properties. | 
 
 ### CI
 
