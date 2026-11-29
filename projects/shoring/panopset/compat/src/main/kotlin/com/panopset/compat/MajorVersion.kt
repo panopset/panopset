@@ -26,6 +26,11 @@ enum class MajorVersion(private val major: Int, val strRep: String, val whenRele
     JSE23(0x43, "Java SE 23", "Sep 2024"),
     JSE24(0x44, "Java SE 24", "Mar 2025"),
     JSE25(0x45, "Java SE 25 LTS", "Sep 2025"),
+    JSE26(0x46, "Java SE 26", "Mar 2026"),
+    JSE27(0x47, "Java SE 27", "Sep 2026"),
+    JSE28(0x48, "Java SE 28", "Mar 2027"),
+    JSE29(0x49, "Java SE 29 LTS", "Sep 2027"),
+    JSE30(0x50, "Java SE 30", "Mar 2028"),
     UNDEFINED(0X00, "Undefined", "Undefined");
 
     override fun toString(): String {
