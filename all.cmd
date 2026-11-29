@@ -1,5 +1,5 @@
 @echo off
-call update.cmd
+call update.cmd %1
 set ERRORLEVEL=
 call clean.cmd
 call build.cmd
