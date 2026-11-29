@@ -9,7 +9,7 @@ date later; panopset.com always has the final release.
 ## 1.7.5 (2026.11.28)
 * Dependency updates.
 * Deployment enhancements.
-* Update email back to karldinwiddie@gmail.com: karl@panopset.com is no longer available since I stopped paying for Google business services due to them [going against](https://www.cnet.com/tech/services-and-software/google-forcing-schools-choose-between-search-engine-ai/) their own policy of [don't be evil](https://en.wikipedia.org/wiki/Don%27t_be_evil).
+* Update email back to karldinwiddie@gmail.com: karl (at) panopset.com is no longer available since I stopped paying for Google business services due to them [going against](https://www.cnet.com/tech/services-and-software/google-forcing-schools-choose-between-search-engine-ai/) their own policy of [don't be evil](https://en.wikipedia.org/wiki/Don%27t_be_evil).
 
 ## 1.7.3 (2026.11.14)
 * Dependency updates.
