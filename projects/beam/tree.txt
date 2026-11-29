@@ -1,0 +1,23 @@
+[INFO] Scanning for projects...
+[INFO] Loaded 24677 auto-discovered prefixes for remote repository central (prefixes-central.txt)
+[INFO] 
+[INFO] -------------------------< com.panopset:beam >--------------------------
+[INFO] Building  1.7.5
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] ------------------------------------------------------------------------
+[ERROR] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  0.437 s
+[INFO] Finished at: 2026-11-29T05:33:18-08:00
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal on project beam: Could not collect dependencies for project com.panopset:beam:jar:1.7.5
+[ERROR] Failed to read artifact descriptor for com.panopset:flywheel:jar:1.7.3
+[ERROR] 	Caused by: The following artifacts could not be resolved: com.panopset:shoring:pom:1.7.5 (absent): prefixes: Path com/panopset/shoring/1.7.5/shoring-1.7.5.pom NOT allowed from central
+[ERROR] -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/DependencyResolutionException

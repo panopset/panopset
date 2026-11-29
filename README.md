@@ -51,9 +51,35 @@ Once everything is set up, then you can update and build:
 Once a deployment is complete, prepare the next version.
 
 * Update deploy.properties PV (Panopset Version) to the next release number.
-* Run (Linux or Mac only):
+* Run:
+
+
+Debian Linux only:
+
 
     ./generateVersion.sh
+
+* Make your code changes. Then, when you are ready to deploy:
+
+
+Linux/Mac:
+
+
+    ./all.sh .
+    cd ../fas21
+    ./all.sh
+    cd ../panopset
+    ./dash.sh
+
+
+Windows:
+
+    all.cmd .
+    cd ..\fas21
+    all.cmd .
+    cd ..\panopset
+    dash.cmd
+
 
 ## Requirements:
 

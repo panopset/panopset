@@ -47,16 +47,14 @@ private class SshClient(val session: Session, val channelSftp: ChannelSftp) {
             if (skipDirectories.isNotEmpty() && skipDirectories.contains(localFile.name)) {
                 return
             }
-            if (isClearRemotePathFirst) {
-                channelSftp.rm("$remotePath/*")
-            }
-            putDirectory(localFile, remotePath, skipDirectories)
+            putDirectory(localFile, remotePath, skipDirectories, isClearRemotePathFirst)
         } else {
             channelSftp.put(localFile.path, remotePath)
         }
     }
 
-    private fun putDirectory(localDirectory: File, remoteDirectoryPath: String, skipDirectories: List<String>) {
+    private fun putDirectory(localDirectory: File, remoteDirectoryPath: String, skipDirectories: List<String>,
+                             isClearRemotePathFirst: Boolean) {
         ensureRemoteDirectoryExists(remoteDirectoryPath)
         val children = localDirectory.listFiles()
             ?: throw IllegalStateException("Unable to list local directory: ${localDirectory.path}")
@@ -66,7 +64,14 @@ private class SshClient(val session: Session, val channelSftp: ChannelSftp) {
                 if (skipDirectories.isNotEmpty() && skipDirectories.contains(child.name)) {
                     continue
                 }
-                putDirectory(child, remoteChildPath, skipDirectories)
+                if (isClearRemotePathFirst) {
+                    try {
+                        channelSftp.rm("$remoteChildPath/*")
+                    } catch (e: SftpException) {
+                        Logz.dspmsg("${e.message}")
+                    }
+                }
+                putDirectory(child, remoteChildPath, skipDirectories, isClearRemotePathFirst)
             } else {
                 channelSftp.put(child.canonicalPath, remoteChildPath)
             }

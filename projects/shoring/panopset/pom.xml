@@ -5,7 +5,7 @@
     <groupId>com.panopset</groupId>
     <artifactId>shoring</artifactId>
     <packaging>pom</packaging>
-    <version>1.7.4</version>
+    <version>1.7.5</version>
     <properties>
         <!--
         Also update deploy.properties, and ../fas21/projects/shoring/fas12/pom.xml.
@@ -153,7 +153,7 @@
     <developers>
         <developer>
             <name>Karl Dinwiddie</name>
-            <email>karl@panopset.com</email>
+            <email>karldinwiddie@gmail.com</email>
             <organization>Panopset</organization>
             <organizationUrl>https://panopset.com</organizationUrl>
         </developer>

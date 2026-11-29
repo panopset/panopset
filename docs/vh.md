@@ -6,6 +6,11 @@ Not all versions listed, just those with enhancements or bug fixes worth noting 
 The dates are when the release was started. If downloaded from the preview site, panopset.net, they could be out of
 date later; panopset.com always has the final release.
 
+## 1.7.5 (2026.11.28)
+* Dependency updates.
+* Deployment enhancements.
+* Update email back to karldinwiddie@gmail.com: karl@panopset.com is no longer available since I stopped paying for Google business services due to them [going against](https://www.cnet.com/tech/services-and-software/google-forcing-schools-choose-between-search-engine-ai/) their own policy of [don't be evil](https://en.wikipedia.org/wiki/Don%27t_be_evil).
+
 ## 1.7.3 (2026.11.14)
 * Dependency updates.
 * When running dash site deployment, clear the tmp directory first.
@@ -53,12 +58,6 @@ date later; panopset.com always has the final release.
 ## 1.4 (2024.08.05)
 * Bug fixes:
   * Blackjack automatic deal (not fast deal) can crash due to snapshot concurrent modification exception. 
-
-## 1.3.9 (2024.08.01)
-* Bug fixes:
-  * Skyscraper environment substitution on load fails.
-* Enhancements:
-  * Dependency updates.
 
 ## 1.0.1 (2021.08.07)
 * Switched version designations to be consistent with
