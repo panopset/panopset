@@ -6,7 +6,7 @@ Not all versions listed, just those with enhancements or bug fixes worth noting 
 The dates are when the release was started. If downloaded from the preview site, panopset.net, they could be out of
 date later; panopset.com always has the final release.
 
-## 1.7.6 (???)
+## 1.7.6 (2026.11.29)
 * Update Panopset lowerclass application Java MajorVersion out to Java SE 30.
 
 ## 1.7.5 (2026.11.28)
