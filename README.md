@@ -45,10 +45,32 @@ Once everything is set up, then you can update and build:
 | ./build.sh  | build.cmd   | Build desktop and beam.                           |
 | ./jpk.sh    | jpk.cmd     | Create an installer for this platform.            |
 | ./generateVersion.sh| Debian Linux only. | Prepare next version, based on deploy.properties. | 
+| ./runBeam.sh | Debian Linux only. | Run Beam locally on port 8080. |
+| ./deployLocal.sh | Debian Linux only. | Deploy panopset.com to your local nginx web server. |
+
+### Deploy and run locally
+
+Local development is only tested on Linux Mint. It should work an all Debian Linux based system. You will need to
+make adjustments for other platforms.
+
+
+    ./all.sh
+    ./runBeam.sh
+
+In another terminal:
+
+    ./deployLocal.sh
+
+Then navigate to http://localhost.
 
 ### CI
 
-Once a deployment is complete, prepare the next version.
+Panopset is a 100% open source company. Not just the end user software, the two websites, including APIs as well. 
+You might have to rename a bunch of stuff, but you could even branch off the whole company if you like. (Panopset.com 
+itself, along with fas21.com, is for sale for ten million dollars plus a reasonable amount of stock in the purchasing 
+company.)
+
+Once server deployment is complete, prepare the next version.
 
 * Update deploy.properties PV (Panopset Version) to the next release number.
 * Run:
