@@ -1,3 +1,4 @@
 #!/bin/bash
-# Run Beam on your local workstation, on port 8080.
+cp -R projects/slab/pan/raw/* /var/www/html
+cp -R tmp/html/* /var/www/html
 

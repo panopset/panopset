@@ -61,6 +61,14 @@ In another terminal:
 
     ./deployLocal.sh
 
+Finally, you'll need to add this to your local /etc/nginx/sites-available/default nginx config file:
+
+
+    location /beam/ {
+        proxy_pass http://localhost:8080/;
+    }
+
+
 Then navigate to http://localhost.
 
 ### CI
