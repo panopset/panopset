@@ -8,11 +8,11 @@ package com.panopset.compat
 object AppVersion {
 
     fun getVersion(): String {
-        return "1.7.8"
+        return "1.7.9"
     }
 
     fun getBuildNumber(): String {
-        return "202611291623"
+        return "202611291629"
     }
 
     fun getFullVersion(): String {

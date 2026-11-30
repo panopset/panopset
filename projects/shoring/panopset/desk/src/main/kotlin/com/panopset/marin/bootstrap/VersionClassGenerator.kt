@@ -27,8 +27,8 @@ class VersionClassGenerator(private val srcDirectory: String, private var versio
         updateShoringProject("fxapp")
         updatePom(2,"$srcDirectory/projects/beam/pom.xml")
         updatePom(1,"$srcDirectory/../fas21/projects/shoring/fas21/pom.xml")
-        updatePom(2,"$srcDirectory/../fas21/projects/shoring/fas21/fsbengine/pom.xml")
-        updatePom(1,"$srcDirectory/../fas21/projects/shoring/fas21/fsbdesk/pom.xml")
+        updatePom(1,"$srcDirectory/../fas21/projects/shoring/fas21/fsbengine/pom.xml")
+        updatePom(2,"$srcDirectory/../fas21/projects/shoring/fas21/fsbdesk/pom.xml")
     }
 
     private fun updateShoringProject(project: String) {
